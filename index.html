@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Zeinaiah's Berry First Birthday & Christening</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --berry-red: #d92b4b;
+      --berry-dark: #9e1932;
+      --soft-pink: #ffe6ec;
+      --gingham-pink: #ffd1dc;
+      --cream-bg: #fff9fa;
+      --leaf-green: #4a8c4a;
+      --text-dark: #4a252c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      color: var(--text-dark);
+      background-color: var(--soft-pink);
+      /* Pink & White Gingham Pattern */
+      background-image: 
+        linear-gradient(90deg, rgba(255, 182, 193, 0.35) 50%, transparent 50%),
+        linear-gradient(rgba(255, 182, 193, 0.35) 50%, transparent 50%);
+      background-size: 32px 32px;
+      line-height: 1.5;
+      padding: 12px 8px;
+      overflow-x: hidden;
+    }
+
+    .invitation-wrapper {
+      width: 100%;
+      max-width: 540px;
+      margin: 0 auto;
+      background: var(--cream-bg);
+      border-radius: 28px;
+      border: 4px solid #fff;
+      box-shadow: 0 12px 30px rgba(217, 43, 75, 0.18);
+      overflow: hidden;
+    }
+
+    /* Decorative Top Header */
+    .top-banner {
+      background: linear-gradient(135deg, #ff758f, #ff4d6d);
+      color: white;
+      text-align: center;
+      padding: 12px 16px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    section {
+      padding: 32px 18px;
+      text-align: center;
+      position: relative;
+    }
+
+    section:not(:last-child) {
+      border-bottom: 2px dashed #ffb3c1;
+    }
+
+    /* Hero Section */
+    .hero-subtitle {
+      font-size: clamp(0.82rem, 3.2vw, 0.98rem);
+      font-weight: 700;
+      color: var(--berry-dark);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .script-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.8rem, 11vw, 3.8rem);
+      color: var(--berry-red);
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .ribbon-badge {
+      display: inline-block;
+      background-color: var(--berry-red);
+      color: #fff;
+      padding: 7px 22px;
+      border-radius: 50px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 600;
+      font-size: clamp(0.88rem, 3.5vw, 1.05rem);
+      letter-spacing: 1px;
+      box-shadow: 0 4px 12px rgba(217, 43, 75, 0.28);
+      margin-bottom: 20px;
+    }
+
+    .baby-name {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(2.4rem, 10vw, 3.3rem);
+      font-weight: 700;
+      color: var(--berry-red);
+      text-shadow: 2px 2px 0px #ffd1dc;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+      line-height: 1.1;
+    }
+
+    /* Responsive Large Main Photo Frame */
+    .photo-frame-large {
+      width: min(76vw, 310px);
+      height: min(76vw, 310px);
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      padding: 8px;
+      background: linear-gradient(135deg, #ff4d6d, #ffb3c1);
+      box-shadow: 0 10px 25px rgba(217, 43, 75, 0.25);
+    }
+
+    .photo-frame-large img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 62%;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      background-color: #fff;
+      display: block;
+    }
+
+    /* Date Highlight Box */
+    .date-banner {
+      display: inline-block;
+      width: 100%;
+      max-width: 320px;
+      background: #fff;
+      border: 2px solid #ffb3c1;
+      border-radius: 20px;
+      padding: 12px 20px;
+      box-shadow: 0 6px 15px rgba(217, 43, 75, 0.08);
+    }
+
+    .date-day {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--leaf-green);
+    }
+
+    .date-main {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.3rem, 5.5vw, 1.6rem);
+      font-weight: 700;
+      color: var(--berry-red);
+      letter-spacing: 1px;
+    }
+
+    /* Location Guide */
+    .section-heading {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.6rem, 6.5vw, 2rem);
+      color: var(--berry-red);
+      margin-bottom: 20px;
+    }
+
+    .venue-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .venue-card {
+      background: #fff;
+      border: 2px solid #ffd1dc;
+      border-radius: 22px;
+      padding: 20px 16px;
+      box-shadow: 0 6px 15px rgba(217, 43, 75, 0.06);
+    }
+
+    .venue-icon {
+      font-size: 2rem;
+      margin-bottom: 6px;
+    }
+
+    .venue-type {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.05rem;
+      color: var(--berry-red);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .venue-name {
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin: 4px 0;
+      color: var(--text-dark);
+    }
+
+    .venue-address {
+      font-size: 0.92rem;
+      color: #6e474f;
+      margin-bottom: 12px;
+    }
+
+    .time-pill {
+      display: inline-block;
+      background: var(--berry-red);
+      color: #fff;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 0.86rem;
+    }
+
+    /* Mobile-Friendly Dual Photo Grid */
+    .dual-photo-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .photo-frame-medium {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 22px;
+      padding: 6px;
+      background: linear-gradient(135deg, #ff758f, #ffd1dc);
+      box-shadow: 0 8px 18px rgba(217, 43, 75, 0.16);
+    }
+
+    .photo-frame-medium img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 62%;
+      border-radius: 16px;
+      border: 3px solid #fff;
+      background-color: #fff;
+      display: block;
+    }
+
+    /* Godparents Section */
+    .godparents-intro {
+      font-style: italic;
+      color: #6e474f;
+      margin: 0 auto 22px;
+      font-size: 0.92rem;
+      padding: 0 6px;
+    }
+
+    .godparents-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      text-align: center;
+    }
+
+    .godparent-col {
+      background: #fff;
+      border-radius: 20px;
+      padding: 16px 8px;
+      border: 2px solid #ffd1dc;
+    }
+
+    .godparent-col h3 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.3rem;
+      color: var(--berry-red);
+      margin-bottom: 10px;
+      border-bottom: 2px solid var(--soft-pink);
+      padding-bottom: 6px;
+    }
+
+    .godparent-list {
+      list-style: none;
+      font-weight: 700;
+      font-size: clamp(0.85rem, 3.4vw, 0.96rem);
+      color: var(--text-dark);
+    }
+
+    .godparent-list li {
+      padding: 4px 2px;
+      border-bottom: 1px dotted #ffe6ec;
+    }
+
+    .godparent-list li:last-child {
+      border-bottom: none;
+    }
+
+    /* Footer */
+    .footer-section {
+      background: linear-gradient(180deg, var(--cream-bg), #ffe6ec);
+    }
+
+    .photo-frame-footer {
+      width: min(68vw, 260px);
+      height: min(68vw, 260px);
+      margin: 20px auto 0;
+      border-radius: 50%;
+      padding: 8px;
+      background: linear-gradient(135deg, #ff4d6d, #ffb3c1);
+      box-shadow: 0 10px 24px rgba(217, 43, 75, 0.22);
+    }
+
+    .photo-frame-footer img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 62%;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      background-color: #fff;
+      display: block;
+    }
+
+    .footer-signoff {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.4rem, 6vw, 1.7rem);
+      color: var(--berry-red);
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="invitation-wrapper">
+    <div class="top-banner">🍓 You Are Invited 🍓</div>
+
+    <!-- PAGE 1: HERO SECTION -->
+    <section class="hero-section">
+      <p class="hero-subtitle">Please join us as we celebrate the</p>
+      <h1 class="script-title">Berry First</h1>
+      <div class="ribbon-badge">BIRTHDAY &amp; CHRISTENING</div>
+      <p class="hero-subtitle">of our sweet little berry</p>
+      <h2 class="baby-name">ZEINAIAH</h2>
+
+      <div class="photo-frame-large">
+        <img src="zeinaiah1.jpg" alt="Baby Zeinaiah" />
+      </div>
+
+      <div class="date-banner">
+        <div class="date-day">Sunday</div>
+        <div class="date-main">DECEMBER 6, 2026</div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: LOCATION GUIDE -->
+    <section class="location-section">
+      <h2 class="section-heading">🍓 Location Guide 🍓</h2>
+      
+      <div class="venue-cards">
+        <div class="venue-card">
+          <div class="venue-icon">⛪</div>
+          <div class="venue-type">Christening Ceremony</div>
+          <div class="venue-name">San Isidro Labrador Parish</div>
+          <div class="venue-address">78 Malhacan Road</div>
+          <span class="time-pill">📅 Dec 6, 2026 • 10:00 AM</span>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-icon">🎂</div>
+          <div class="venue-type">Reception Celebration</div>
+          <div class="venue-name">Bulac St., Malhacan (Dulo)</div>
+          <div class="venue-address">To follow right after the church ceremony</div>
+          <span class="time-pill">🍓 Lunch &amp; Party</span>
+        </div>
+      </div>
+
+      <!-- Ibang Litrato ni Zeinaiah -->
+      <div class="dual-photo-row">
+        <div class="photo-frame-medium">
+          <img src="zeinaiah2.jpg" alt="Baby Zeinaiah Pose 2" />
+        </div>
+        <div class="photo-frame-medium">
+          <img src="zeinaiah3.jpg" alt="Baby Zeinaiah Pose 3" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: GODPARENTS SECTION -->
+    <section class="godparents-section">
+      <h2 class="section-heading">🍓 Beloved Godparents 🍓</h2>
+      <p class="godparents-intro">
+        "To guide, to love, and to walk beside—introducing Zeinaiah's beloved Ninang and Ninong."
+      </p>
+
+      <div class="godparents-grid">
+        <!-- NINANG -->
+        <div class="godparent-col">
+          <h3>Ninang</h3>
+          <ul class="godparent-list">
+            <li>Ansherina</li>
+            <li>Celene</li>
+            <li>Christina</li>
+            <li>Lorie</li>
+            <li>Estifanie</li>
+            <li>Louisa</li>
+            <li>Jacqui</li>
+            <li>Maxxine</li>
+            <li>Ella</li>
+            <li>Angel</li>
+            <li>Chessika</li>
+            <li>Akira</li>
+            <li>Arianne</li>
+            <li>Charlene</li>
+          </ul>
+        </div>
+
+        <!-- NINONG -->
+        <div class="godparent-col">
+          <h3>Ninong</h3>
+          <ul class="godparent-list">
+            <li>Hennessy</li>
+            <li>Jiro</li>
+            <li>Joshua</li>
+            <li>Ken</li>
+            <li>Justin</li>
+            <li>Adrian</li>
+            <li>Jhon Cris</li>
+            <li>Chon</li>
+            <li>Jeral</li>
+            <li>Mark</li>
+            <li>Romar</li>
+            <li>Myke</li>
+            <li>Antony</li>
+            <li>Joshmanel</li>
+            <li>John</li>
+            <li>Mac</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: FOOTER -->
+    <section class="footer-section">
+      <p class="script-title">See you on my special day!</p>
+      <p class="hero-subtitle">December 6, 2026 • Love,</p>
+      <div class="footer-signoff">🍓 ZEINAIAH 🍓</div>
+
+      <div class="photo-frame-footer">
+        <img src="zeinaiah4.jpg" alt="Baby Zeinaiah Pose 4" />
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
